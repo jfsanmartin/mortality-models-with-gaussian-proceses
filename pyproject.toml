@@ -1,0 +1,5 @@
+[project]
+name = "mortality-models-with-gaussian-proceses"
+version = "0.1.0"
+requires-python = ">= 3.14.7"
+dependencies = []
